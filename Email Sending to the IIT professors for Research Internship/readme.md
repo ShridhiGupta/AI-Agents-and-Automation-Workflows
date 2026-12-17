@@ -22,8 +22,7 @@ The workflow reads professors’ research interests from a Google Sheet, generat
 ## Use Case
 Ideal for students or researchers looking to:
 - Reach out to professors for research internships
-- Automate cold academic emails professionally
-- Scale personalized outreach without manual effort
+- Automate c
 
 ## Output
 Each email includes:
