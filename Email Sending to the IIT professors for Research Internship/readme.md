@@ -19,10 +19,6 @@ The workflow reads professors’ research interests from a Google Sheet, generat
 - **Google Sheets API**
 - **Gmail API**
 
-## Use Case
-Ideal for students or researchers looking to:
-
-
 ## Output
 Each email includes:
 - Custom subject line
